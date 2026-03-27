@@ -1,0 +1,633 @@
+{
+    "ReturnToStart": 1b,
+    "Brain": {
+        "memories": {
+        }
+    },
+    "NpcInv": [
+    ],
+    "BossColor": 1,
+    "PotionEffect": 0,
+    "Size": 5,
+    "stopAndInteract": 1b,
+    "Resistances": {
+        "Arrow": 1.0f,
+        "Explosion": 1.0f,
+        "Knockback": 1.0f,
+        "Melee": 1.0f
+    },
+    "BossBar": 1b,
+    "RespawnTime": 0,
+    "NpcAngrySound": "",
+    "ReactsToFire": 0b,
+    "IgnoreCobweb": 0b,
+    "PositionOffsetZ": 5.0f,
+    "PositionOffsetY": 5.0f,
+    "PositionOffsetX": 5.0f,
+    "CanUpdate": 1b,
+    "LootMode": 0,
+    "TransformHasAI": 0b,
+    "AttackStrenght": 5,
+    "PersistenceRequired": 0b,
+    "id": "customnpcs:customnpc",
+    "IsStatue": 0b,
+    "MovingPatern": 0,
+    "NpcLines": {
+        "Lines": [
+        ]
+    },
+    "DefendFaction": 0b,
+    "FireIndirect": 0,
+    "NpcVisible": 0,
+    "LinkedNpcName": "",
+    "NpcScenes": {
+        "Scenes": [
+        ]
+    },
+    "HitSound": "minecraft:entity.arrow.hit",
+    "FindShelter": 2,
+    "Air": 300s,
+    "Orientation": 0,
+    "ScriptLanguage": "ECMAScript",
+    "HandItems": [
+        {
+        },
+        {
+        }
+    ],
+    "KnockBack": 0,
+    "TransformHasJob": 0b,
+    "ArmorDropChances": [
+        0.085f,
+        0.085f,
+        0.085f,
+        0.085f
+    ],
+    "BurnInSun": 0b,
+    "StandingState": 0,
+    "AttackInvisible": 0b,
+    "NpcInteractNPCLines": {
+        "Lines": [
+        ]
+    },
+    "HurtTime": 0s,
+    "WalkingRange": 10,
+    "ShotCount": 1,
+    "pDur": 5,
+    "AttackRange": 2,
+    "ActiveRange": 32,
+    "NpcKillLines": {
+        "Lines": [
+        ]
+    },
+    "PotionImmune": 0b,
+    "AvoidsSun": 0b,
+    "Texture": "customnpcs:textures/battlemage.png",
+    "NpcJob": 0,
+    "BurstCount": 1,
+    "NpcAttackLines": {
+        "Lines": [
+        ]
+    },
+    "pSpeed": 10,
+    "pArea": 0,
+    "DeathTime": 0s,
+    "pImpact": 0,
+    "MoveState": 0,
+    "pRender3D": 1b,
+    "Motion": [
+        0.0d,
+        -0.0784000015258789d,
+        0.0d
+    ],
+    "CombatRegen": 0,
+    "NpcsTimers": [
+        {
+            "Ticks": 4,
+            "TimerTicks": 11,
+            "Repeat": 1b,
+            "ID": 11
+        }
+    ],
+    "MarkovGender": 0,
+    "pEffect": 0,
+    "DistanceToMelee": 0,
+    "NpcStepSound": "",
+    "FireRate": 5,
+    "LeftHanded": 0b,
+    "pEffAmp": 0,
+    "OnGround": 1b,
+    "ImmuneToFire": 0b,
+    "OverlayGlowing": 1b,
+    "NpcKilledLines": {
+        "Lines": [
+        ]
+    },
+    "Fire": -1s,
+    "ArmorItems": [
+        {
+        },
+        {
+        },
+        {
+        },
+        {
+        }
+    ],
+    "DisablePitch": 0b,
+    "pPhysics": 1b,
+    "TransformHasInv": 0b,
+    "NpcInteractLines": {
+        "Lines": [
+        ]
+    },
+    "HurtByTimestamp": 2354,
+    "pSpin": 0b,
+    "NpcHurtSound": "minecraft:entity.player.hurt",
+    "pTrail": 0,
+    "CreatureType": 0,
+    "Attributes": [
+        {
+            "Base": 0.0d,
+            "Name": "minecraft:generic.movement_speed"
+        },
+        {
+            "Base": 60.0d,
+            "Name": "minecraft:generic.max_health"
+        },
+        {
+            "Base": 0.08d,
+            "Name": "forge:entity_gravity"
+        },
+        {
+            "Base": 0.0d,
+            "Name": "forge:swim_speed"
+        },
+        {
+            "Base": 5.0d,
+            "Name": "minecraft:generic.attack_damage"
+        },
+        {
+            "Base": 64.0d,
+            "Name": "minecraft:generic.follow_range"
+        },
+        {
+            "Base": 0.0d,
+            "Name": "minecraft:generic.flying_speed"
+        },
+        {
+            "Base": 0.0d,
+            "Name": "forge:step_height_addition"
+        }
+    ],
+    "Invulnerable": 0b,
+    "TransformHasDisplay": 0b,
+    "NoFallDamage": 0b,
+    "AbsorptionAmount": 0.0f,
+    "TransformHasRole": 0b,
+    "Name": "Battle Mage",
+    "FallDistance": 0.0f,
+    "SkinColor": 16777215,
+    "NpcIdleSound": "",
+    "Weapons": [
+        {
+            "Slot": 0b,
+            "id": "minecraft:iron_axe",
+            "Count": 1b,
+            "tag": {
+                "Damage": 0
+            }
+        }
+    ],
+    "NPCDialogOptions": [
+    ],
+    "AggroRange": 64,
+    "DirectLOS": 0b,
+    "HealthRegen": 0,
+    "ForgeCaps": {
+        "betterhurttimer:hurt": {
+            "ticksToShieldDamage": 0,
+            "ticksToArmorDamage": 0
+        }
+    },
+    "HandDropChances": [
+        0.085f,
+        0.085f
+    ],
+    "NpcModelData": {
+        "CustomSkinUrl": "",
+        "BodyConfig": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "MoveAnimation": 16,
+        "Legs2Config": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "SimpleRender": 0b,
+        "ArmsConfig": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "ExtraData": {
+        },
+        "HeadConfig": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "LegsConfig": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "Arms2Config": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "Parts": [
+        ],
+        "NewParts": [
+        ],
+        "WingMode": 0,
+        "DisplayName": "",
+        "Animation": 0,
+        "ModelType": 0,
+        "LastEdited": 1736643431718L
+    },
+    "VisibleAvailability": {
+        "AvailabilityQuestId": -1,
+        "AvailabilityScoreboardType": 1,
+        "AvailabilityFactionStance": 0,
+        "AvailabilityScoreboard2Value": 1,
+        "AvailabilityQuest": 0,
+        "AvailabilityDialog4": 0,
+        "AvailabilityScoreboardObjective": "",
+        "AvailabilityDialog3": 0,
+        "AvailabilityQuest2": 0,
+        "AvailabilityQuest3": 0,
+        "AvailabilityScoreboard2Objective": "",
+        "AvailabilityQuest4": 0,
+        "ModRev": 18,
+        "AvailabilityDialog2": 0,
+        "AvailabilityDayTime": 0,
+        "AvailabilityFaction2Id": -1,
+        "AvailabilityScoreboardValue": 1,
+        "AvailabilityFaction": 0,
+        "AvailabilityDialog": 0,
+        "AvailabilityScoreboard2Type": 1,
+        "AvailabilityFaction2": 0,
+        "AvailabilityFactionId": -1,
+        "AvailabilityFaction2Stance": 0,
+        "AvailabilityDialogId": -1,
+        "AvailabilityQuest4Id": -1,
+        "AvailabilityQuest3Id": -1,
+        "AvailabilityQuest2Id": -1,
+        "AvailabilityDialog2Id": -1,
+        "AvailabilityDialog3Id": -1,
+        "AvailabilityDialog4Id": -1,
+        "AvailabilityMinPlayerLevel": 0
+    },
+    "minDelay": 20,
+    "DoorInteract": 2,
+    "MoveSpeed": 0,
+    "TransformEditingModus": 0b,
+    "UsingSkinUrl": 0b,
+    "SkinUrl": "",
+    "CanSwim": 1b,
+    "GroundSound": "minecraft:block.stone.break",
+    "MountControl": 0b,
+    "MaxHealth": 60,
+    "HideBodyWhenKilled": 1b,
+    "AttackSpeed": 30,
+    "PotionDuration": 5,
+    "maxDelay": 40,
+    "ScriptEnabled": 1b,
+    "Role": 0,
+    "DropChance": [
+        {
+            "Integer": 100.0f,
+            "Slot": 0
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 1
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 2
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 3
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 4
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 5
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 6
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 7
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 8
+        }
+    ],
+    "FactionPoints": {
+        "DecreaseFaction1Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFactions1": -1,
+        "OptionFactions2": -1,
+        "OptionFaction1Points": 100,
+        "DecreaseFaction2Points": 0b
+    },
+    "pDamage": 4,
+    "KilledTime": 0L,
+    "AimWhileShooting": 0b,
+    "CanPickUpLoot": 0b,
+    "AttackOtherFactions": 0b,
+    "CanDrown": 1b,
+    "pSize": 5,
+    "CanSprint": 0b,
+    "CanLeap": 0b,
+    "TransformIsActive": 0b,
+    "ForgeData": {
+        "cnpcmarkdata": {
+            "marks": [
+            ]
+        },
+        "CNPCStoredData": {
+            "Mana": 0.0d,
+            "Armor": 1.0d,
+            "Defense": 1.0d
+        }
+    },
+    "MovingState": 0,
+    "MovingPos": 0,
+    "PotionAmp": 0,
+    "OnAttack": 0,
+    "FallFlying": 0b,
+    "MaxExp": 0,
+    "OrderedLines": 0b,
+    "PortalCooldown": 0,
+    "pGlows": 0b,
+    "TransformHasAdvanced": 0b,
+    "TransformHasStats": 0b,
+    "MovementType": 0,
+    "FiringSound": "minecraft:entity.arrow.shoot",
+    "ModRev": 18,
+    "Accuracy": 60,
+    "MinExp": 0,
+    "Armor": [
+    ],
+    "CloakTexture": "",
+    "GlowTexture": "",
+    "MaxFiringRange": 15,
+    "pXlr8": 0b,
+    "MarkovGeneratorId": 8,
+    "Scripts": [
+        {
+            "Script": "var Melee
+function init (e) {
+  e.npc.storeddata.put(\"Defense\", 1)
+  Melee = false
+  e.npc.ai.setWalkingSpeed(0)
+}
+function target (e) {
+  e.npc.timers.forceStart(1, 5, false)
+  e.npc.timers.forceStart(5, 20, false)
+}
+
+            //Melee
+function meleeAttack (e) {
+  var T = e.target
+  e.damage *= T.storeddata.get(\"Defense\")
+  e.npc.executeCommand(\"/particle spit \"+e.npc.x+\" \"+(e.npc.y+0.3)+\" \"+e.npc.z+\" 0.3 0.3 0.3 0.1 10 force\")
+  e.npc.world.playSoundAt(e.npc.getPos(), \"minecraft:entity.zombie.break_wooden_door\", 0.5, 1.5)
+  var x = e.npc.x, y = e.npc.y, z = e.npc.z
+  var adx = T.x - x, adz = T.z - z
+  var dmag = Math.sqrt(adx * adx + adz * adz)
+  var dx = adx / dmag, dz = adz / dmag
+  if (Math.random() < 0.5) {
+    e.npc.setMotionX(-dx*0.8)
+    e.npc.setMotionZ(-dz*0.8)
+  }
+  else {
+    e.npc.setMotionX(1)
+  }
+  e.npc.setMotionY(0.5)
+}
+
+function timer (e) {
+var Thread = Java.type(\"java.lang.Thread\");
+var HThread = Java.extend(Thread,{
+run: function(){
+
+  var T = e.npc.getAttackTarget()
+  if (T == null) {return}
+  if (e.id == 1) {
+    var dist = e.npc.pos.distanceTo(T.getPos())
+    Melee = false
+    if (dist > 24) {
+      e.npc.ai.setWalkingSpeed(5)
+    }
+    if (dist > 12 && dist < 24) {
+      e.npc.ai.setWalkingSpeed(0)
+    }
+    if (dist < 12) {
+      e.npc.ai.setWalkingSpeed(6)
+      Melee = true
+    }
+    if (Melee == false && !e.npc.timers.has(5)) {e.npc.timers.forceStart(5, 20, false)}
+    e.npc.timers.forceStart(1, 5, false)
+  }
+
+            //Ranged
+  if (e.id == 5 && Melee == false) {
+    var rdm = Math.round(Math.random()*3)
+    if (rdm <= 1) {
+      baseBlast(e, T)
+      var attackCooldown = 15
+    }
+    if (rdm == 2) {
+      e.npc.setMotionY(0.4)
+      e.npc.setMotionZ(1.5)
+      for (var i = 0; i < 5; i++) {
+        blastSpray(e, T)
+        Thread.sleep(200)
+      }
+      var attackCooldown = 40
+    }
+    if (rdm == 3) {
+      flameSpray(e, T)
+      var attackCooldown = 40
+    }
+    e.npc.timers.forceStart(5, attackCooldown, false)
+  }
+
+}});
+var H = new HThread();
+H.start();
+}
+
+            //Ranged Attacks
+function baseBlast (e, T) {
+var Thread = Java.type(\"java.lang.Thread\");
+var HThread = Java.extend(Thread,{
+run: function(){
+
+  var pSpeed = 0.4
+  var x = e.npc.x, y = e.npc.y, z = e.npc.z
+  var adx = T.x - x, ady = T.y - y, adz = T.z - z
+  var dmag = Math.sqrt(adx * adx + ady * ady + adz * adz)
+  var dx = adx / dmag, dy = ady / dmag, dz = adz / dmag
+  e.npc.world.playSoundAt(e.npc.getPos(), \"customnpcs:magic.shot\", 1, 0.7)
+  for (var i = 0; i < 200; i++) {
+    var pX = x + (dx*i*pSpeed)+dx*pSpeed
+    var pY = y + (dy*i*pSpeed) + 1.4
+    var pZ = z + (dz*i*pSpeed)+dz*pSpeed
+    e.npc.executeCommand(\"/particle enchanted_hit \"+pX+\" \"+pY+\" \"+pZ+\" 0.2 0.2 0.2 0 20 force\")
+    e.npc.executeCommand(\"/particle crit \"+pX+\" \"+pY+\" \"+pZ+\" 0.1 0.1 0.1 0 5 force\")
+    var bPos = e.API.getIPos(pX, pY, pZ)
+    var toHit = e.npc.world.getNearbyEntities(bPos, 1, -1)
+
+    for (var a = 0; a < toHit.length; a++) {
+      if (toHit[a].getName() != e.npc.getName()) {
+        toHit[a].damage(3 * toHit[a].storeddata.get(\"Defense\"))
+        return
+      }
+    }
+    Thread.sleep(20)
+  }
+
+}});
+var H = new HThread();
+H.start();
+}
+
+function blastSpray (e, T) {
+var Thread = Java.type(\"java.lang.Thread\");
+var HThread = Java.extend(Thread,{
+run: function(){
+
+  var pSpeed = 0.6
+  var x = e.npc.x, y = e.npc.y, z = e.npc.z
+  var adx = T.x - x, ady = T.y - y, adz = T.z - z
+  var dmag = Math.sqrt(adx * adx + ady * ady + adz * adz)
+  var dx = adx / dmag, dy = ady / dmag, dz = adz / dmag
+  e.npc.world.playSoundAt(e.npc.getPos(), \"customnpcs:magic.shot\", 0.5, 1.5)
+  for (var i = 0; i < 100; i++) {
+    var pX = x + (dx*i*pSpeed)+dx*pSpeed
+    var pY = y + (dy*i*pSpeed) + 1.4
+    var pZ = z + (dz*i*pSpeed)+dz*pSpeed
+    e.npc.executeCommand(\"/particle smoke \"+pX+\" \"+pY+\" \"+pZ+\" 0.05 0.05 0.05 0 3 force\")
+    var bPos = e.API.getIPos(pX, pY, pZ)
+    var toHit = e.npc.world.getNearbyEntities(bPos, 1, -1)
+
+    for (var a = 0; a < toHit.length; a++) {
+      if (toHit[a].getName() != e.npc.getName()) {
+        toHit[a].damage(1 * toHit[a].storeddata.get(\"Defense\"))
+        return
+      }
+    }
+    Thread.sleep(20)
+  }
+
+}});
+var H = new HThread();
+H.start();
+}
+function flameSpray (e, T) {
+var Thread = Java.type(\"java.lang.Thread\");
+var HThread = Java.extend(Thread,{
+run: function(){
+
+  var pSpeed = 1
+  var x = e.npc.x, y = e.npc.y, z = e.npc.z
+  var adx = T.x - x, ady = T.y - y, adz = T.z - z
+  var dmag = Math.sqrt(adx * adx + ady * ady + adz * adz)
+  var dx = adx / dmag, dy = ady / dmag, dz = adz / dmag
+  e.npc.world.playSoundAt(e.npc.getPos(), \"customnpcs:magic.shot\", 1, 0.7)
+  for (var i = 0; i < 50; i++) {
+    var pX = x + (dx*i*pSpeed)
+    var pY = y + (dy*i*pSpeed) + 1
+    var pZ = z + (dz*i*pSpeed)
+
+    var bPos = e.API.getIPos(pX, pY, pZ)
+    var toHit = e.npc.world.getNearbyEntities(bPos, 1.5, -1)
+    e.npc.world.playSoundAt(bPos, \"minecraft:entity.blaze.shoot\", 0.5, 0.8)
+    e.API.executeCommand(e.npc.getWorld(), \"/particle flame \"+pX+\" \"+pY+\" \"+pZ+\" 0.4 0.4 0.4 0.1 50 force\")
+
+    for (var a = 0; a < toHit.length; a++) {
+      if (toHit[a].getName() != e.npc.getName()) {
+        toHit[a].damage(1 * toHit[a].storeddata.get(\"Defense\"))
+      }
+    }
+    Thread.sleep(100)
+  }
+
+}});
+var H = new HThread();
+H.start();
+}",
+            "Console": [
+            ],
+            "ScriptList": [
+            ]
+        }
+    ],
+    "Health": 60.0f,
+    "pStick": 0b,
+    "MovingPause": 1b,
+    "NpcDeathSound": "minecraft:entity.player.hurt",
+    "FactionID": 2,
+    "Title": "",
+    "TotalTicksAlive": 3802972L,
+    "Rotation": [
+        115.77423f,
+        0.0f
+    ],
+    "ShowName": 0,
+    "npcInteracting": 1b,
+    "AvoidsWater": 0b,
+    "NoLivingAnimation": 0b,
+    "SpawnCycle": 3
+}

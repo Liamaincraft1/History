@@ -1,0 +1,56 @@
+{
+    "bodyColor": 0,
+    "eyesColor": 0,
+    "ItemGiversList": [
+    ],
+    "body": 0,
+    "isActive": 0b,
+    "DialogData": [
+    ],
+    "leg": 0,
+    "hair": 0,
+    "MailData": [
+    ],
+    "PlayerName": "AsianDoesMC",
+    "hairColor": 0,
+    "UUID": "4a8399ea-0353-42cd-8a5d-785761071ad4",
+    "ScriptStoreddata": {
+        "Mana": 100.0d,
+        "Phase": 1.0d,
+        "Character": "Mage",
+        "Armor": 1.0d,
+        "Defense": 1.0d
+    },
+    "TransportData": [
+    ],
+    "NpcsTimers": [
+        {
+            "Ticks": 0,
+            "TimerTicks": 1,
+            "Repeat": 1b,
+            "ID": 1
+        }
+    ],
+    "FactionData": [
+        {
+            "Points": 0,
+            "Faction": 2
+        }
+    ],
+    "BankData": [
+    ],
+    "jacket": 0,
+    "QuestData": {
+        "CompletedQuests": [
+        ],
+        "ActiveQuests": [
+        ]
+    },
+    "PlayerCompanionId": 0,
+    "shoes": 0,
+    "ItemGiverChained": [
+    ],
+    "isMale": 0b,
+    "face": 0,
+    "peculiarities": [I;]
+}

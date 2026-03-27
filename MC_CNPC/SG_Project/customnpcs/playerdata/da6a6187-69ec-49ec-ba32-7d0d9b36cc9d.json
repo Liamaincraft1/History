@@ -1,0 +1,62 @@
+{
+    "bodyColor": 0,
+    "eyesColor": 0,
+    "ItemGiversList": [
+    ],
+    "body": 0,
+    "isActive": 0b,
+    "DialogData": [
+    ],
+    "leg": 0,
+    "hair": 0,
+    "MailData": [
+    ],
+    "PlayerName": "Liamaincraft",
+    "hairColor": 0,
+    "UUID": "da6a6187-69ec-49ec-ba32-7d0d9b36cc9d",
+    "ScriptStoreddata": {
+        "Mana": 100.0d,
+        "Phase": 1.0d,
+        "Character": "Galactic",
+        "Armor": 1.0d,
+        "gAngle": 15.0d,
+        "Defense": 1.0d,
+        "Bleeding": 0.0d
+    },
+    "TransportData": [
+    ],
+    "NpcsTimers": [
+        {
+            "Ticks": 0,
+            "TimerTicks": 1,
+            "Repeat": 1b,
+            "ID": 1
+        }
+    ],
+    "FactionData": [
+        {
+            "Points": 2000,
+            "Faction": 0
+        },
+        {
+            "Points": 0,
+            "Faction": 2
+        }
+    ],
+    "BankData": [
+    ],
+    "jacket": 0,
+    "QuestData": {
+        "CompletedQuests": [
+        ],
+        "ActiveQuests": [
+        ]
+    },
+    "PlayerCompanionId": 0,
+    "shoes": 0,
+    "ItemGiverChained": [
+    ],
+    "isMale": 0b,
+    "face": 0,
+    "peculiarities": [I;]
+}

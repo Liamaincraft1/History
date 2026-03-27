@@ -1,0 +1,25 @@
+[20:37:33][FINE/customnpcs][noppes.npcs.controllers.ScriptController:55] Thu Dec 12 20:37:33 UTC 2024
+[20:37:33][FINE/customnpcs][noppes.npcs.CustomNpcs:193] Script Engines Available:
+[20:37:33][FINE/customnpcs][noppes.npcs.CustomNpcs:193] lua: .lua
+[20:37:33][FINE/customnpcs][noppes.npcs.CustomNpcs:193] ECMAScript: .js
+[20:37:41][FINE/customnpcs][noppes.npcs.controllers.LinkedNpcController:28] Loading Linked Npcs
+[20:37:41][FINE/customnpcs][noppes.npcs.controllers.LinkedNpcController:28] Done loading Linked Npcs
+[20:37:50][FINE/customnpcs][noppes.npcs.CustomNpcs:242] Loading Dialogs
+[20:37:50][FINE/customnpcs][noppes.npcs.CustomNpcs:242] Done loading Dialogs
+[21:38:33][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Started scene 1btn
+[21:46:40][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] ScriptedItem script errored
+[22:41:23][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Started scene 3btn
+[22:41:23][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Started scene 2btn
+[22:41:25][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Paused scene 3btn at 1
+[22:41:25][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Paused scene 2btn at 1
+[22:41:25][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Started scene 3btn from 1
+[22:41:25][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Paused scene 3btn at 1
+[23:39:54][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] ServerPlayer{x=210, y=47, z=-30} script errored
+[23:40:32][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] ServerPlayer{x=210, y=47, z=-31} script errored
+[03:59:11][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Started scene 2btn from 1
+[03:59:12][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Paused scene 1btn at 21751
+[03:59:14][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Paused scene 2btn at 3
+[03:59:15][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Started scene 1btn from 21751
+[16:17:39][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Paused scene 1btn at 63945
+[16:26:43][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Started scene 1btn from 63945
+[16:34:25][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Paused scene 1btn at 64385

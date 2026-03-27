@@ -1,0 +1,24 @@
+[20:22:10][FINE/customnpcs][noppes.npcs.controllers.ScriptController:55] Thu Dec 12 20:22:10 UTC 2024
+[20:22:10][FINE/customnpcs][noppes.npcs.CustomNpcs:193] Script Engines Available:
+[20:22:11][FINE/customnpcs][noppes.npcs.CustomNpcs:193] lua: .lua
+[20:22:11][FINE/customnpcs][noppes.npcs.CustomNpcs:193] ECMAScript: .js
+[20:22:18][FINE/customnpcs][noppes.npcs.controllers.LinkedNpcController:28] Loading Linked Npcs
+[20:22:18][FINE/customnpcs][noppes.npcs.controllers.LinkedNpcController:28] Done loading Linked Npcs
+[20:22:27][FINE/customnpcs][noppes.npcs.CustomNpcs:242] Loading Dialogs
+[20:22:27][FINE/customnpcs][noppes.npcs.CustomNpcs:242] Done loading Dialogs
+[20:23:08][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Cant run commands if CommandBlocks are disabled
+[20:23:08][WARNING/customnpcs][noppes.npcs.api.wrapper.WrapperNpcAPI:259] Cant run commands if CommandBlocks are disabled
+[20:23:08][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Cant run commands if CommandBlocks are disabled
+[20:23:08][WARNING/customnpcs][noppes.npcs.api.wrapper.WrapperNpcAPI:259] Cant run commands if CommandBlocks are disabled
+[20:23:10][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Cant run commands if CommandBlocks are disabled
+[20:23:10][WARNING/customnpcs][noppes.npcs.api.wrapper.WrapperNpcAPI:259] Cant run commands if CommandBlocks are disabled
+[20:23:10][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Cant run commands if CommandBlocks are disabled
+[20:23:10][WARNING/customnpcs][noppes.npcs.api.wrapper.WrapperNpcAPI:259] Cant run commands if CommandBlocks are disabled
+[20:23:34][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Cant run commands if CommandBlocks are disabled
+[20:23:34][WARNING/customnpcs][noppes.npcs.api.wrapper.WrapperNpcAPI:259] Cant run commands if CommandBlocks are disabled
+[20:23:34][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Cant run commands if CommandBlocks are disabled
+[20:23:34][WARNING/customnpcs][noppes.npcs.api.wrapper.WrapperNpcAPI:259] Cant run commands if CommandBlocks are disabled
+[20:23:35][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Cant run commands if CommandBlocks are disabled
+[20:23:35][WARNING/customnpcs][noppes.npcs.api.wrapper.WrapperNpcAPI:259] Cant run commands if CommandBlocks are disabled
+[20:23:35][FINE/customnpcs][noppes.npcs.shared.common.CommonUtil:17] Cant run commands if CommandBlocks are disabled
+[20:23:35][WARNING/customnpcs][noppes.npcs.api.wrapper.WrapperNpcAPI:259] Cant run commands if CommandBlocks are disabled

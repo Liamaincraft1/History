@@ -1,0 +1,60 @@
+{
+    "ScriptEnabled": 1b,
+    "ScriptConsole": [
+        {
+            "Long": 1735569001210L,
+            "String": " tab 1:
+javax.script.ScriptException: ReferenceError: \"player\" is not defined in <eval> at line number 1
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.api.scripting.NashornScriptEngine.throwAsScriptException(NashornScriptEngine.java:463)
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.api.scripting.NashornScriptEngine.evalImpl(NashornScriptEngine.java:447)
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.api.scripting.NashornScriptEngine.evalImpl(NashornScriptEngine.java:399)
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.api.scripting.NashornScriptEngine.evalImpl(NashornScriptEngine.java:395)
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.api.scripting.NashornScriptEngine.eval(NashornScriptEngine.java:151)
+	at java.scripting/javax.script.AbstractScriptEngine.eval(Unknown Source)
+	at TRANSFORMER/customnpcs@1.20.1.20240824/noppes.npcs.controllers.ScriptContainer.run(ScriptContainer.java:138)
+	at TRANSFORMER/customnpcs@1.20.1.20240824/noppes.npcs.controllers.ScriptContainer.run(ScriptContainer.java:112)
+	at TRANSFORMER/customnpcs@1.20.1.20240824/noppes.npcs.controllers.data.PlayerScriptData.runScript(PlayerScriptData.java:88)
+	at TRANSFORMER/customnpcs@1.20.1.20240824/noppes.npcs.EventHooks.onPlayerInit(EventHooks.java:300)
+	at TRANSFORMER/customnpcs@1.20.1.20240824/noppes.npcs.controllers.data.PlayerScriptData.runScript(PlayerScriptData.java:82)
+	at TRANSFORMER/customnpcs@1.20.1.20240824/noppes.npcs.EventHooks.onPlayerKeyEvent(EventHooks.java:417)
+	at TRANSFORMER/customnpcs@1.20.1.20240824/noppes.npcs.packets.server.SPacketPlayerKeyPressed.handle(SPacketPlayerKeyPressed.java:52)
+	at TRANSFORMER/customnpcs@1.20.1.20240824/noppes.npcs.packets.PacketServerBasic.lambda$handle$0(PacketServerBasic.java:48)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.util.thread.BlockableEventLoop.m_18693_(BlockableEventLoop.java:67)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(Unknown Source)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.TickTask.run(TickTask.java:18)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:770)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:161)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.MinecraftServer.m_129961_(MinecraftServer.java:753)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.MinecraftServer.m_7245_(MinecraftServer.java:747)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.util.thread.BlockableEventLoop.m_18701_(BlockableEventLoop.java:139)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.MinecraftServer.m_130012_(MinecraftServer.java:733)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:665)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: <eval>:1 ReferenceError: \"player\" is not defined
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.internal.runtime.ECMAErrors.error(ECMAErrors.java:57)
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.internal.runtime.ECMAErrors.referenceError(ECMAErrors.java:318)
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.internal.runtime.ECMAErrors.referenceError(ECMAErrors.java:290)
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.internal.objects.Global.__noSuchProperty__(Global.java:1614)
+	at org.openjdk.nashorn.scripts/org.openjdk.nashorn.internal.scripts.Script$67$\\^eval\\_.:program(<eval>:1)
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.internal.runtime.ScriptFunctionData.invoke(ScriptFunctionData.java:646)
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.internal.runtime.ScriptFunction.invoke(ScriptFunction.java:513)
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.internal.runtime.ScriptRuntime.apply(ScriptRuntime.java:520)
+	at MC-BOOTSTRAP/org.openjdk.nashorn/org.openjdk.nashorn.api.scripting.NashornScriptEngine.evalImpl(NashornScriptEngine.java:442)
+	... 27 more"
+        }
+    ],
+    "Scripts": [
+        {
+            "Script": "player",
+            "Console": [
+            ],
+            "ScriptList": [
+            ]
+        }
+    ],
+    "ScriptLanguage": "ECMAScript"
+}

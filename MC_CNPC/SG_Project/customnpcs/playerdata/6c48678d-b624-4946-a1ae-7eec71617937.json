@@ -1,0 +1,54 @@
+{
+    "bodyColor": 0,
+    "eyesColor": 0,
+    "ItemGiversList": [
+    ],
+    "body": 0,
+    "isActive": 0b,
+    "DialogData": [
+    ],
+    "leg": 0,
+    "hair": 0,
+    "MailData": [
+    ],
+    "PlayerName": "FLEIXIOR",
+    "hairColor": 0,
+    "UUID": "6c48678d-b624-4946-a1ae-7eec71617937",
+    "ScriptStoreddata": {
+        "Mana": 89.0d
+    },
+    "TransportData": [
+    ],
+    "NpcsTimers": [
+        {
+            "Ticks": 1,
+            "TimerTicks": 1,
+            "Repeat": 1b,
+            "ID": 1
+        },
+        {
+            "Ticks": 8,
+            "TimerTicks": 22,
+            "Repeat": 1b,
+            "ID": 22
+        }
+    ],
+    "FactionData": [
+    ],
+    "BankData": [
+    ],
+    "jacket": 0,
+    "QuestData": {
+        "CompletedQuests": [
+        ],
+        "ActiveQuests": [
+        ]
+    },
+    "PlayerCompanionId": 0,
+    "shoes": 0,
+    "ItemGiverChained": [
+    ],
+    "isMale": 0b,
+    "face": 0,
+    "peculiarities": [I;]
+}

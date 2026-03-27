@@ -1,0 +1,13 @@
+{
+    "ScriptEnabled": 1b,
+    "Scripts": [
+        {
+            "Script": "forge",
+            "Console": [
+            ],
+            "ScriptList": [
+            ]
+        }
+    ],
+    "ScriptLanguage": "ECMAScript"
+}

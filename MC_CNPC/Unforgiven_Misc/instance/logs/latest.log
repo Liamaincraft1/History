@@ -1,0 +1,173 @@
+[14Dec2024 06:43:44.207] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.3.2, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412]
+[14Dec2024 06:43:44.215] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.12 by Eclipse Adoptium; OS Linux arch amd64 version 6.1.0-26-amd64
+[14Dec2024 06:43:45.121] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[14Dec2024 06:43:45.139] [main/INFO] [mixin-transmog/]: Mixin Transmogrifier is definitely up to no good...
+[14Dec2024 06:43:45.197] [main/INFO] [mixin-transmog/]: crimes against java were committed
+[14Dec2024 06:43:45.221] [main/INFO] [mixin-transmog/]: Original mixin transformation service successfully crobbed by mixin-transmogrifier!
+[14Dec2024 06:43:45.276] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/server/mods/Connector-1.0.0-beta.46+1.20.1.jar%23110%23113!/ Service=ModLauncher Env=SERVER
+[14Dec2024 06:43:45.834] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/fmlcore/1.20.1-47.3.2/fmlcore-1.20.1-47.3.2.jar is missing mods.toml file
+[14Dec2024 06:43:45.840] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/javafmllanguage/1.20.1-47.3.2/javafmllanguage-1.20.1-47.3.2.jar is missing mods.toml file
+[14Dec2024 06:43:45.842] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.3.2/lowcodelanguage-1.20.1-47.3.2.jar is missing mods.toml file
+[14Dec2024 06:43:45.845] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/mclanguage/1.20.1-47.3.2/mclanguage-1.20.1-47.3.2.jar is missing mods.toml file
+[14Dec2024 06:43:46.572] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 49 dependencies adding them to mods collection
+[14Dec2024 06:43:50.043] [main/INFO] [org.sinytra.connector.locator.DependencyResolver/]: Dependency resolution found 3 candidates to load
+[14Dec2024 06:43:52.694] [main/INFO] [org.sinytra.connector.service.hacks.ModuleLayerMigrator/]: Successfully made module authlib transformable
+[14Dec2024 06:43:53.883] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[14Dec2024 06:43:54.105] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments []
+[14Dec2024 06:43:54.466] [main/INFO] [axiom/]: Loading Mixin Plugin for Axiom/4.1.0
+[14Dec2024 06:43:54.482] [main/WARN] [mixin/]: Reference map '' for adapter.init.mixins.json could not be read. If this is a development environment you can ignore this message
+[14Dec2024 06:43:55.079] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/MouseHandler for invalid dist DEDICATED_SERVER
+[14Dec2024 06:43:55.080] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/MouseHandler (java.lang.RuntimeException: Attempted to load class net/minecraft/client/MouseHandler for invalid dist DEDICATED_SERVER)
+[14Dec2024 06:43:55.080] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.MouseHandler was not found fabric-screen-api-v1.mixins.json:MouseMixin from mod fabric_screen_api_v1
+[14Dec2024 06:43:55.083] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER
+[14Dec2024 06:43:55.083] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/gui/screens/Screen (java.lang.RuntimeException: Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER)
+[14Dec2024 06:43:55.083] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.gui.screens.Screen was not found fabric-screen-api-v1.mixins.json:ScreenAccessor from mod fabric_screen_api_v1
+[14Dec2024 06:43:56.054] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.3.5).
+[14Dec2024 06:44:04.940] [main/INFO] [axiom/]: Initializing Axiom/4.1.0. Build timestamp: 1725897522148
+[14Dec2024 06:44:05.348] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.3.2, for MC 1.20.1 with MCP 20230612.114412
+[14Dec2024 06:44:05.349] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.3.2 Initialized
+[14Dec2024 06:44:05.790] [main/INFO] [net.minecraft.resources.RegistryDataLoader/]: Capturing existing worldgen registries
+[14Dec2024 06:44:05.790] [main/INFO] [net.minecraft.resources.RegistryDataLoader/]: Found 0 injected RegistryDataLoader worldgen registries
+[14Dec2024 06:44:06.336] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file /server/config/betterhurttimer-common.toml is not correct. Correcting
+[14Dec2024 06:44:06.352] [Thread-2/WARN] [net.minecraftforge.fml.config.ConfigFileTypeHandler/CONFIG]: Configuration file /server/config/betterhurttimer-common.toml is not correct. Correcting
+[14Dec2024 06:44:06.712] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [attributefix] Starting version check at https://updates.blamejared.com/get?n=attributefix&gv=1.20.1
+[14Dec2024 06:44:07.383] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [attributefix] Found status: BETA Current: 21.0.4 Target: 21.0.4
+[14Dec2024 06:44:07.384] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[14Dec2024 06:44:07.593] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.3.2 Target: 47.3.12
+[14Dec2024 06:44:07.593] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [flywheel] Starting version check at https://api.modrinth.com/updates/flywheel/forge_updates.json
+[14Dec2024 06:44:07.725] [modloading-worker-0/INFO] [com.sk89q.worldedit.extension.platform.PlatformManager/]: Got request to register class com.sk89q.worldedit.forge.ForgePlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@69371e83]
+[14Dec2024 06:44:07.736] [modloading-worker-0/INFO] [com.sk89q.worldedit.forge.ForgeWorldEdit/]: WorldEdit for Forge (version 7.2.15+6463-5ca4dff) is loaded
+[14Dec2024 06:44:07.784] [modloading-worker-0/INFO] [AttributeFix/]: Loaded values for 19 compatible attributes.
+[14Dec2024 06:44:07.797] [modloading-worker-0/INFO] [AttributeFix/]: Loaded 19 values from config.
+[14Dec2024 06:44:07.799] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [flywheel] Found status: BETA Current: 0.6.11-13 Target: null
+[14Dec2024 06:44:07.804] [modloading-worker-0/INFO] [AttributeFix/]: Saving config file. 19 entries.
+[14Dec2024 06:44:07.804] [modloading-worker-0/INFO] [AttributeFix/]: Applying changes for 19 attributes.
+[14Dec2024 06:44:09.020] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[14Dec2024 06:44:10.244] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/server/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23125!/assets/.mcassetsroot' uses unexpected schema
+[14Dec2024 06:44:10.244] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/server/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23125!/data/.mcassetsroot' uses unexpected schema
+[14Dec2024 06:44:11.869] [main/INFO] [com.sk89q.worldedit.extension.platform.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
+[14Dec2024 06:44:13.109] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 7 recipes
+[14Dec2024 06:44:13.339] [main/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1271 advancements
+[14Dec2024 06:44:14.164] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.20.1
+[14Dec2024 06:44:14.165] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[14Dec2024 06:44:14.166] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[14Dec2024 06:44:14.167] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[14Dec2024 06:44:14.335] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on 0.0.0.0:23185
+[14Dec2024 06:44:14.366] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using epoll channel type
+[14Dec2024 06:44:15.078] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
+[14Dec2024 06:44:15.459] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[14Dec2024 06:44:18.236] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[14Dec2024 06:44:18.245] [Worker-Main-5/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[14Dec2024 06:44:18.247] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[14Dec2024 06:44:18.257] [Worker-Main-5/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[14Dec2024 06:44:18.258] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[14Dec2024 06:44:18.259] [Worker-Main-4/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[14Dec2024 06:44:18.464] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[14Dec2024 06:44:18.977] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[14Dec2024 06:44:19.462] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[14Dec2024 06:44:19.961] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 1%
+[14Dec2024 06:44:20.461] [Worker-Main-4/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 41%
+[14Dec2024 06:44:20.981] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 5521 ms
+[14Dec2024 06:44:20.982] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (6.433s)! For help, type "help"
+[14Dec2024 06:44:21.017] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: CustomNPC PermissionNode<Boolean>s available:
+[14Dec2024 06:44:21.017] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.edit.blocks
+[14Dec2024 06:44:21.018] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.edit.villager
+[14Dec2024 06:44:21.018] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.global.bank
+[14Dec2024 06:44:21.018] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.global.dialog
+[14Dec2024 06:44:21.018] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.global.faction
+[14Dec2024 06:44:21.018] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.global.linked
+[14Dec2024 06:44:21.019] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.global.naturalspawn
+[14Dec2024 06:44:21.019] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.global.playerdata
+[14Dec2024 06:44:21.019] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.global.quest
+[14Dec2024 06:44:21.019] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.global.recipe
+[14Dec2024 06:44:21.019] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.global.transport
+[14Dec2024 06:44:21.019] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.npc.advanced
+[14Dec2024 06:44:21.019] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.npc.ai
+[14Dec2024 06:44:21.019] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.npc.clone
+[14Dec2024 06:44:21.019] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.npc.create
+[14Dec2024 06:44:21.019] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.npc.delete
+[14Dec2024 06:44:21.020] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.npc.display
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.npc.freeze
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.npc.gui
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.npc.inventory
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.npc.reset
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.npc.stats
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.scenes
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.soulstone.all
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.spawner.create
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.spawner.mob
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.tool.mounter
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.tool.nbtbook
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.tool.pather
+[14Dec2024 06:44:21.021] [Server thread/INFO] [noppes.npcs.CustomNpcs/]: customnpcs.tool.scripter
+[14Dec2024 06:44:21.021] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[14Dec2024 06:44:22.182] [Netty Epoll Server IO #1/INFO] [net.minecraftforge.server.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
+[14Dec2024 06:44:22.195] [Netty Epoll Server IO #1/ERROR] [axiom/]: Exception in connection. Logging for debug purposes
+io.netty.handler.codec.DecoderException: java.lang.IndexOutOfBoundsException: readerIndex(1) + length(1) exceeds writerIndex(1): PooledUnsafeDirectByteBuf(ridx: 1, widx: 1, cap: 1)
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:489) ~[netty-codec-4.1.82.Final.jar%2381!/:4.1.82.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:280) ~[netty-codec-4.1.82.Final.jar%2381!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:379) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:365) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:336) ~[netty-codec-4.1.82.Final.jar%2381!/:4.1.82.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:308) ~[netty-codec-4.1.82.Final.jar%2381!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:379) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:365) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at net.minecraft.server.network.LegacyQueryHandler.channelRead(LegacyQueryHandler.java:95) ~[server-1.20.1-20230612.114412-srg.jar%23125!/:?]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:379) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:365) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:286) ~[netty-handler-4.1.82.Final.jar%2383!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:379) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:365) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:379) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:365) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919) ~[netty-transport-4.1.82.Final.jar%2385!/:4.1.82.Final]
+	at io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:800) ~[netty-transport-classes-epoll-4.1.82.Final.jar%2386!/:4.1.82.Final]
+	at io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:499) ~[netty-transport-classes-epoll-4.1.82.Final.jar%2386!/:4.1.82.Final]
+	at io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:397) ~[netty-transport-classes-epoll-4.1.82.Final.jar%2386!/:4.1.82.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.82.Final.jar%2382!/:4.1.82.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.82.Final.jar%2382!/:4.1.82.Final]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+Caused by: java.lang.IndexOutOfBoundsException: readerIndex(1) + length(1) exceeds writerIndex(1): PooledUnsafeDirectByteBuf(ridx: 1, widx: 1, cap: 1)
+	at io.netty.buffer.AbstractByteBuf.checkReadableBytes0(AbstractByteBuf.java:1442) ~[netty-buffer-4.1.82.Final.jar%2380!/:4.1.82.Final]
+	at io.netty.buffer.AbstractByteBuf.readByte(AbstractByteBuf.java:730) ~[netty-buffer-4.1.82.Final.jar%2380!/:4.1.82.Final]
+	at net.minecraft.network.FriendlyByteBuf.readByte(FriendlyByteBuf.java:1197) ~[server-1.20.1-20230612.114412-srg.jar%23125!/:?]
+	at net.minecraft.network.FriendlyByteBuf.m_130242_(FriendlyByteBuf.java:527) ~[server-1.20.1-20230612.114412-srg.jar%23125!/:?]
+	at net.minecraft.network.FriendlyByteBuf.m_130136_(FriendlyByteBuf.java:670) ~[server-1.20.1-20230612.114412-srg.jar%23125!/:?]
+	at net.minecraft.network.protocol.login.ServerboundHelloPacket.<init>(ServerboundHelloPacket.java:12) ~[server-1.20.1-20230612.114412-srg.jar%23125!/:?]
+	at net.minecraft.network.ConnectionProtocol$PacketSet.m_178327_(ConnectionProtocol.java:459) ~[server-1.20.1-20230612.114412-srg.jar%23125!/:?]
+	at net.minecraft.network.ConnectionProtocol.m_178321_(ConnectionProtocol.java:522) ~[server-1.20.1-20230612.114412-srg.jar%23125!/:?]
+	at net.minecraft.network.PacketDecoder.decode(PacketDecoder.java:32) ~[server-1.20.1-20230612.114412-srg.jar%23125!/:?]
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:519) ~[netty-codec-4.1.82.Final.jar%2381!/:4.1.82.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:458) ~[netty-codec-4.1.82.Final.jar%2381!/:4.1.82.Final]
+	... 27 more
+[14Dec2024 10:30:54.057] [User Authenticator #1/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: UUID of player AsianDoesMC is 4a8399ea-0353-42cd-8a5d-785761071ad4
+[14Dec2024 10:30:56.273] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: AsianDoesMC[/103.137.204.23:51686] logged in with entity id 21 at (328.3219837488003, 72.28260115000448, 47.84541758721148)
+[14Dec2024 10:30:56.401] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: AsianDoesMC joined the game
+[14Dec2024 10:31:02.395] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [AsianDoesMC: Set the time to 1000]
+[14Dec2024 10:31:56.824] [User Authenticator #2/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: UUID of player Liamaincraft is da6a6187-69ec-49ec-ba32-7d0d9b36cc9d
+[14Dec2024 10:31:58.144] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Liamaincraft[/88.122.25.76:32041] logged in with entity id 22 at (263.4476719854721, 53.5034293121485, 48.688373783008764)
+[14Dec2024 10:31:58.168] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Liamaincraft joined the game
+[14Dec2024 10:32:15.278] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Liamaincraft lost connection: Disconnected
+[14Dec2024 10:32:15.279] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Liamaincraft left the game
+[14Dec2024 10:37:12.525] [User Authenticator #3/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: UUID of player Liamaincraft is da6a6187-69ec-49ec-ba32-7d0d9b36cc9d
+[14Dec2024 10:37:13.835] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Liamaincraft[/88.122.25.76:22453] logged in with entity id 23 at (285.28057132623553, 64.74776105621129, 53.68763064491674)
+[14Dec2024 10:37:13.868] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Liamaincraft joined the game
+[14Dec2024 10:38:14.872] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Liamaincraft: Teleported Liamaincraft to AsianDoesMC]
+[14Dec2024 10:44:38.274] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Liamaincraft: Stopping the server]
+[14Dec2024 10:44:38.321] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[14Dec2024 10:44:38.322] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[14Dec2024 10:44:38.336] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: AsianDoesMC lost connection: Disconnected
+[14Dec2024 10:44:38.337] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: AsianDoesMC left the game
+[14Dec2024 10:44:38.349] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[14Dec2024 10:44:38.457] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[KS]'/minecraft:overworld
+[14Dec2024 10:44:38.651] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[KS]'/minecraft:the_end
+[14Dec2024 10:44:38.654] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[KS]'/minecraft:the_nether
+[14Dec2024 10:44:38.676] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14Dec2024 10:44:38.677] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14Dec2024 10:44:38.678] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14Dec2024 10:44:38.678] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

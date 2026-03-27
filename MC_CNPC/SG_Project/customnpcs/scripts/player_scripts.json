@@ -1,0 +1,372 @@
+{
+    "ScriptEnabled": 1b,
+    "ScriptConsole": [
+    ],
+    "Scripts": [
+        {
+            "Script": "var GALACTICsAngle = 0, GALACTICsSpeed = 1
+var Target
+function init (e) {
+  Target = null
+  e.player.storeddata.put(\"gAngle\", 0)
+  e.player.setMaxHealth(100)
+  e.player.setHealth(e.player.getMaxHealth())
+  e.player.storeddata.put(\"Phase\", 1)
+  e.player.storeddata.put(\"Mana\", 100)
+  e.player.timers.forceStart(1, 0, true)
+}
+function chat (e) {
+  var arg = e.message.split(\" \")
+  if (e.message[0] == \"!\") {
+    e.setCanceled(true)
+  }
+  if (arg[0].toLowerCase() == \"!help\") {
+    e.player.message(\"§b!reset to go back to the character screen.\")
+    e.player.message(\"§b!clear to clear yourself??\")
+  }
+  if (arg[0].toLowerCase() == \"!reset\") {
+    e.API.executeCommand(e.player.getWorld(), \"/clear \"+e.player.getDisplayName())
+    e.player.kill()
+  }
+  if (arg[0].toLowerCase() == \"!clear\") {
+    e.API.executeCommand(e.player.getWorld(), \"/clear \"+e.player.getDisplayName())
+  }
+}
+
+function damaged (e) {
+  var data = e.player.storeddata
+  if (e.player.timers.has(1702)) {e.damage = 0}
+  if (e.damageSource.getType() == \"fall\") {e.damage = 0}
+
+  /*if (data.get(\"Character\") == \"Berserker\" && data.get(\"Phase\") == 1 && e.player.getHealth() < e.player.getMaxHealth()/4) {
+    e.player.storeddata.put(\"Phase\", 2)
+    e.player.storeddata.put(\"Armor\", 1)
+    e.player.setMaxHealth(200)
+    e.player.setHealth(e.player.getMaxHealth())
+    e.API.executeCommand(e.player.getWorld(), \"/attribute \"+e.player.getDisplayName()+\" minecraft:generic.movement_speed base set 0.12\")
+    e.player.addPotionEffect(1, 5, 4, false)
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:entity.wither.death\", 2, 0.5)
+    e.API.executeCommand(e.player.getWorld(), \"/particle dust 0.3 0 0 4 \"+e.player.x+\" \"+(e.player.y+1)+ \" \"+e.player.z+\" 0.5 1 0.5 0 500 force\")
+    e.API.executeCommand(e.player.getWorld(), \"/particle large_smoke \"+e.player.x+\" \"+(e.player.y+1)+ \" \"+e.player.z+\" 0.5 1 0.5 0.2 500 force\")
+    e.API.executeCommand(e.player.getWorld(), \"/clear \"+e.player.getDisplayName())
+    e.player.giveItem(e.player.world.getBlock(2, 100, 0).getContainer().getSlot(4))
+  }*/
+}
+function tick (e) {
+  var data = e.player.storeddata
+  var char = data.get(\"Character\")
+  e.player.setHunger(20)
+  if (e.player.getHealth() < e.player.getMaxHealth() && e.player.getHealth() > 0) {e.player.setHealth(e.player.getHealth() + 0.2)}
+
+            //Mana Regen
+  if (data.get(\"Mana\") < 100) {
+    data.put(\"Mana\", data.get(\"Mana\") + 1)
+    if (data.get(\"Character\") == \"Mage\" && e.player.getHealth() < e.player.getMaxHealth()/4) {
+      data.put(\"Mana\", data.get(\"Mana\") - 0.5)
+    }
+  }
+
+  if (e.player.getHealth() < e.player.getMaxHealth()/4) {
+    e.player.playSound(\"minecraft:entity.warden.heartbeat\", 2-e.player.getHealth()*0.08, 1)
+  }
+
+}
+function attack (e) {
+  if (e.target != null) {
+    if (e.type == 1) {
+      Target = e.target
+    }
+  }
+}
+function keyPressed (e) {
+
+            //Movement stuff
+  var data = e.player.storeddata
+  var char = data.get(\"Character\")
+  var Mana = data.get(\"Mana\")
+  if (e.key == 81 && !e.player.timers.has(1701)) {
+    if (e.player.getMCEntity().	m_20096_() == true && Mana >= 3 && char == \"Mage\") {mainMove(e, char)}
+    if (e.player.getMCEntity().	m_20096_() == true && Mana >= 5 && char == \"Berserker\") {mainMove(e, char)}
+    if (e.player.getMCEntity().	m_20096_() == true && Mana >= 5 && char == \"Zenith\") {mainMove(e, char)}
+    if (Mana >= 3 && char == \"Galactic\") {mainMove(e, char)}
+  }
+
+  if (e.key == 86 && !e.player.timers.has(1701)) {
+    if (e.player.getMCEntity().	m_20096_() == true && Mana >= 5 && char == \"Mage\") {secondMove(e, char)}
+    if (e.player.getMCEntity().	m_20096_() == true && Mana >= 8 && char == \"Berserker\") {secondMove(e, char)}
+  }
+}
+function timer (e) {
+  var x = e.player.x, y = e.player.y+1, z = e.player.z
+  var targetHP = \"None\"
+  var targetName = \"Target Not Found\"
+  if (Target != null) {
+    targetHP = Target.getHealth()
+    targetName = Target.getName()
+  }
+  if (e.id == 1) {
+    var data = e.player.storeddata
+
+            //Defense Calculation
+    var effectResist = e.player.getPotionEffect(10) + 1
+    var Def = data.get(\"Armor\") * (1 - effectResist/10)
+            //Def systems for each character
+    if (data.get(\"Character\") == \"Mage\" && e.player.getHealth() < e.player.getMaxHealth()/4) {Def = Def * 0.5}
+
+    if (e.player.timers.has(1702)) {Def = 0}
+    data.put(\"Defense\", Def)
+
+
+    if (data.get(\"Character\") == \"Galactic\") {
+      galacticAppearance(e)
+      if (GALACTICsSpeed > 1) {GALACTICsSpeed -= 0.1}
+      if (e.player.y < -59) {
+        var angle = e.player.getRotation()
+        var pitch = e.player.getPitch()
+        var dx = -Math.sin(angle * Math.PI / 180)
+        var dz = Math.cos(angle * Math.PI / 180)
+        var sneakSpeed = 1
+        if (e.player.isSneaking()) {sneakSpeed = 0}
+        e.player.setMotionX(dx*0.2*GALACTICsSpeed*sneakSpeed)
+        e.player.setMotionZ(dz*0.2*GALACTICsSpeed*sneakSpeed)
+        e.player.setMotionY(0.08)
+        if (e.player.y < -60) {e.player.setMotionY(0.15)}
+        var rColor = Math.random()*0.5
+        var bColor = Math.random()*0.8 + 0.2
+        e.API.executeCommand(e.player.getWorld(), \"/particle dust \"+rColor+\" 0 \"+bColor+\" 2 \"+e.player.x+\" \"+e.player.y+\" \"+e.player.z+\" 0.5 0.3 0.5 0 10 force\")
+      }
+    }
+    if (data.get(\"Character\") == \"Zenith\" && e.player.getMCEntity().	m_20096_() == true) {
+      var pColor = Math.random()*0.5
+      e.API.executeCommand(e.player.getWorld(), \"/particle dust 1 1 \"+pColor+\" 2 \"+e.player.x+\" \"+(e.player.y+0.1)+\" \"+e.player.z+\" 0.1 0 0.1 0 2 force\")
+    }
+
+              //Berserker Phase 2 and gui stuff
+    if (data.get(\"Character\") == \"Berserker\" && e.player.storeddata.get(\"Phase\") == 2) {
+      e.API.executeCommand(e.player.getWorld(), \"/particle dust 0.3 0.1 0.1 4 \"+e.player.x+\" \"+(e.player.y+1)+ \" \"+e.player.z+\" 0.2 0.5 0.2 0 2 force\")
+      e.API.executeCommand(e.player.getWorld(), \"/title \"+ e.player.getDisplayName() +\" actionbar [\\\"\\\",{\\\"text\\\":\\\"Rage: \"+ e.player.storeddata.get(\"Mana\") +\" \\\",\\\"bold\\\":true,\\\"color\\\":\\\"red\\\"},{\\\"text\\\":\\\"/ \\\",\\\"bold\\\":true,\\\"color\\\":\\\"white\\\"},{\\\"text\\\":\\\"\"+targetName+\": \\\",\\\"bold\\\":true,\\\"color\\\":\\\"red\\\"},{\\\"text\\\":\\\"\"+ targetHP +\"\\\",\\\"bold\\\":true,\\\"color\\\":\\\"yellow\\\"}]\")
+    }
+    else {
+      e.API.executeCommand(e.player.getWorld(), \"/title \"+ e.player.getDisplayName() +\" actionbar [\\\"\\\",{\\\"text\\\":\\\"Mana: \"+ e.player.storeddata.get(\"Mana\") +\" \\\",\\\"bold\\\":true,\\\"color\\\":\\\"aqua\\\"},{\\\"text\\\":\\\"/ \\\",\\\"bold\\\":true,\\\"color\\\":\\\"white\\\"},{\\\"text\\\":\\\"\"+targetName+\": \\\",\\\"bold\\\":true,\\\"color\\\":\\\"red\\\"},{\\\"text\\\":\\\"\"+ targetHP +\"\\\",\\\"bold\\\":true,\\\"color\\\":\\\"yellow\\\"}]\")
+    }
+    if (e.player.timers.has(1701)) {e.player.setPosition(e.player.x, e.player.y, e.player.z)}
+  }
+
+
+            //V movement
+  if (e.id == 111) {
+    e.API.executeCommand(e.player.getWorld(), \"/particle enchanted_hit \"+x+\" \"+y+\" \"+z+\" 0.2 0.5 0.2 0 100 force\")
+    e.player.setMotionY(-2)
+    e.player.timers.forceStart(112, 0, true)
+  }
+  if (e.id == 112 && e.player.getMCEntity().	m_20096_() == true) {
+    e.API.executeCommand(e.player.getWorld(), \"/particle spit \"+x+\" \"+y+\" \"+z+\" 0.8 0.2 0.8 0.1 50 force\")
+    e.API.executeCommand(e.player.getWorld(), \"/particle lava \"+x+\" \"+(y+1)+\" \"+z+\" 0.25 1 0.25 0 25 force\")
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:entity.generic.explode\", 1, 1.5)
+    e.player.setMotionY(0.6)
+    var bPos = e.API.getIPos(x, y, z)
+    var toHit = e.player.world.getNearbyEntities(bPos, 2, -1)
+    for (var i = 0; i < toHit.length; i++) {
+      if (toHit[i] != null && toHit[i].getName() != e.player.getName()) {
+        toHit[i].damage(20)
+        toHit[i].setMotionY(0.6)
+      }
+    }
+    e.player.timers.stop(112)
+  }
+
+  if (e.id == 121 && e.player.getMCEntity().	m_20096_() == true) {
+    e.API.executeCommand(e.player.getWorld(), \"/particle smoke \"+x+\" \"+y+\" \"+z+\" 0.3 0.4 0.3 0 20 force\")
+    e.API.executeCommand(e.player.getWorld(), \"/particle flame \"+x+\" \"+y+\" \"+z+\" 0.2 0 0.2 0.05 20 force\")
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:item.armor.equip_elytra\", 2, 0.5)
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:entity.blaze.shoot\", 1, 1)
+
+    var angle = e.player.getRotation()+90
+    var pitch = e.player.getPitch()
+    var dx = -Math.sin(angle * Math.PI / 180)
+    var dz = Math.cos(angle * Math.PI / 180)
+    e.player.setMotionX(dx*3)
+    e.player.setMotionY(0.4)
+    e.player.setMotionZ(dz*3)
+    e.player.timers.stop(121)
+  }
+}
+
+function mainMove (e, char) {
+  var angle = e.player.getRotation()
+  var pitch = -e.player.getPitch() * Math.PI / 180
+  var dx = -Math.sin(angle * Math.PI / 180) * (2 * Math.cos(pitch))
+  var dy = Math.sin(pitch) * 2
+  var dz = Math.cos(angle * Math.PI / 180) * (2 * Math.cos(pitch))
+
+  var data = e.player.storeddata
+  var Mana = data.get(\"Mana\")
+
+  if (char == \"Mage\") {
+    data.put(\"Mana\", Mana - 3)
+    var x = e.player.x, y = e.player.y+0.5, z = e.player.z
+    for (var i = 0; i < 3; i++) {
+      e.API.executeCommand(e.player.getWorld(), \"/particle enchanted_hit \"+(x+dx*i)+\" \"+(y+dy*i*0.5)+\" \"+(z+dz*i)+\" 0.2 0.4 0.2 0 100 force\")
+      e.API.executeCommand(e.player.getWorld(), \"/particle end_rod \"+(x+dx*i)+\" \"+(y+dy*i*0.5)+\" \"+(z+dz*i)+\" 0.2 0.4 0.2 0 20 force\")
+    }
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:item.armor.equip_elytra\", 2, 2)
+    e.player.setMotionX(dx*0.6)
+    e.player.setMotionY(0.4)
+    e.player.setMotionZ(dz*0.6)
+  }
+
+  if (char == \"Berserker\") {
+    data.put(\"Mana\", Mana - 5)
+    var x = e.player.x, y = e.player.y+0.5, z = e.player.z
+    for (var i = 0; i < 3; i++) {
+      e.API.executeCommand(e.player.getWorld(), \"/particle smoke \"+x+\" \"+y+\" \"+z+\" 0.3 0.4 0.3 0 20 force\")
+      e.API.executeCommand(e.player.getWorld(), \"/particle flame \"+(x+dx*i)+\" \"+(y+dy*i*0.5)+\" \"+(z+dz*i)+\" 0 0 0 0.1 10 force\")
+    }
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:item.armor.equip_elytra\", 2, 0.5)
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:entity.blaze.hurt\", 1, 0.5)
+    e.player.setMotionX(dx*0.4)
+    e.player.setMotionY(0.4)
+    e.player.setMotionZ(dz*0.4)
+  }
+  if (char == \"Zenith\") {
+    data.put(\"Mana\", Mana - 5)
+    var x = e.player.x, y = e.player.y, z = e.player.z
+    for (var i = 0; i < 3; i++) {
+      e.API.executeCommand(e.player.getWorld(), \"/particle dust 1 1 0.3 2 \"+x+\" \"+(y+0.9)+\" \"+z+\" 0.2 0.45 0.2 0 100 force\")
+      e.API.executeCommand(e.player.getWorld(), \"/particle reverse_portal \"+x+\" \"+(y+0.9)+\" \"+z+\" 0.2 0.45 0.2 0.2 100 force\")
+    }
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:item.armor.equip_elytra\", 2, 0.5)
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:entity.enderman.teleport\", 2, 2)
+    e.player.setMotionX(dx*0.5)
+    e.player.setMotionY(0.3)
+    e.player.setMotionZ(dz*0.5)
+    e.player.setPosition(x+dx*1.5, y, z+dz*1.5)
+  }
+  if (char == \"Galactic\") {
+    data.put(\"Mana\", Mana - 3)
+    var x = e.player.x, y = e.player.y+0.5, z = e.player.z
+    GALACTICsSpeed = 4
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:item.armor.equip_elytra\", 2, 0.5)
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:entity.allay.hurt\", 1, 0.5)
+    e.API.executeCommand(e.player.getWorld(), \"/particle soul_fire_flame \"+x+\" \"+y+\" \"+z+\" 0 0 0 0.2 100 force\")
+  }
+}
+
+function secondMove (e, char) {
+  var angle = e.player.getRotation()
+  var pitch = -e.player.getPitch() * Math.PI / 180
+  var dx = -Math.sin(angle * Math.PI / 180) * (2 * Math.cos(pitch))
+  var dy = Math.sin(pitch) * 2
+  var dz = Math.cos(angle * Math.PI / 180) * (2 * Math.cos(pitch))
+  var x = e.player.x, y = e.player.y+0.3, z = e.player.z
+
+  var data = e.player.storeddata
+  var Mana = data.get(\"Mana\")
+
+  if (char == \"Mage\") {
+    data.put(\"Mana\", Mana - 5)
+    e.API.executeCommand(e.player.getWorld(), \"/particle enchanted_hit \"+x+\" \"+(y+0.3)+\" \"+z+\" 0.7 0.3 0.7 0 400 force\")
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:entity.firework_rocket.blast\", 1, 1)
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:entity.firework_rocket.launch\", 1, 1)
+    e.player.setMotionX(dx*-1)
+    e.player.setMotionY(1.2)
+    e.player.setMotionZ(dz*-1)
+    e.player.timers.forceStart(111, 15, false)
+  }
+  if (char == \"Berserker\") {
+    data.put(\"Mana\", Mana - 8)
+    e.API.executeCommand(e.player.getWorld(), \"/particle smoke \"+x+\" \"+y+\" \"+z+\" 0.3 0.4 0.3 0 20 force\")
+    e.API.executeCommand(e.player.getWorld(), \"/particle flame \"+x+\" \"+y+\" \"+z+\" 0.2 0 0.2 0.05 20 force\")
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:item.armor.equip_elytra\", 2, 0.5)
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:entity.blaze.shoot\", 1, 1)
+
+    angle = e.player.getRotation()-90
+    dx = -Math.sin(angle * Math.PI / 180) * (2 * Math.cos(pitch))
+    dz = Math.cos(angle * Math.PI / 180) * (2 * Math.cos(pitch))
+    e.player.setMotionX(dx*0.5)
+    e.player.setMotionY(0.2)
+    e.player.setMotionZ(dz*0.5)
+    e.player.timers.forceStart(121, 2, true)
+  }
+}",
+            "Console": [
+            ],
+            "ScriptList": [
+                {
+                    "Line": "character.galactic.appearance.js"
+                }
+            ]
+        },
+        {
+            "Script": "function init (e) {
+  if (e.player.y >= 0 && e.player.y < 5) {charScreen(e)}
+}
+function charScreen(e) {
+  var gui = e.API.createCustomGui(1, 256, 256, false, e.player)
+  var data = e.player.storeddata
+  gui.addTexturedRect(1, \"minecraft:textures/gui/demo_background.png\", 0, 0, 256, 256, 0, 0)
+  gui.addLabel(2, \"§9§lCharacters\", 100, 10, 10, 10)
+  gui.addButton(11, \"§1§lMagician\", 40, 25, 70, 25).setHoverText(\"§9§lThe magician is a powerful archmage that has been learning for decades, and specified his spells for varied and mobile combat.\")
+  gui.addButton(21, \"§4§lBerserker\", 146, 25, 70, 25).setHoverText(\"§c The Berserker is a terrifying foe that \\n has stolen thousands of lives and beaten powerful mages.\\n Not a soul knows about his motives,\\n nor the reason for his absurd strenght.\\n\\n But if you ever encounter this beast in combat, \\n know to NEVER engage in close combat.\")
+  gui.addButton(31, \"§e§lZenith\", 40, 75, 70, 25).setHoverText(\"§e The Berserker is a terrifying foe that \\n has stolen thousands of lives and beaten powerful mages.\\n Not a soul knows about his motives,\\n nor the reason for his absurd strenght.\\n\\n But if you ever encounter this beast in combat, \\n know to NEVER engage in close combat.\")
+  gui.addButton(41, \"§1§l§oGA§5§l§oLA§1§l§oCT§5§l§oIC\", 146, 75, 70, 25).setHoverText(\"§1 The Berserker is a terrifying foe that \\n has stolen thousands of lives and beaten powerful mages.\\n Not a soul knows about his motives,\\n nor the reason for his absurd strenght.\\n\\n But if you ever encounter this beast in combat, \\n know to NEVER engage in close combat.\")
+  e.player.showCustomGui(gui)
+}
+function customGuiButton(e) {
+  var gui = e.API.createCustomGui(1, 256, 256, false, e.player)
+  var data = e.player.storeddata
+
+  if (e.buttonId == 11) {
+    e.player.setPosition(0.01, -61, 0.01)
+    e.player.storeddata.put(\"Armor\", 1)
+    e.player.storeddata.put(\"Character\", \"Mage\")
+    e.API.executeCommand(e.player.getWorld(), \"/attribute \"+e.player.getDisplayName()+\" minecraft:generic.movement_speed base set 0.12\")
+    for (var i = 0; i < 9; i++) {
+      e.player.giveItem(e.player.world.getBlock(1, 100, 0).getContainer().getSlot(i))
+    }
+    e.player.closeGui()
+  }
+  if (e.buttonId == 21) {
+    e.player.setPosition(0.01, -61, 0.01)
+    e.player.storeddata.put(\"Armor\", 0.5)
+    e.player.storeddata.put(\"Character\", \"Berserker\")
+    e.API.executeCommand(e.player.getWorld(), \"/attribute \"+e.player.getDisplayName()+\" minecraft:generic.movement_speed base set 0.08\")
+    for (var i = 0; i < 9; i++) {
+      e.player.giveItem(e.player.world.getBlock(2, 100, 0).getContainer().getSlot(i))
+    }
+    e.player.closeGui()
+  }
+  if (e.buttonId == 31) {
+    e.player.setPosition(0.01, -61, 0.01)
+    e.player.storeddata.put(\"Armor\", 1)
+    e.player.setMaxHealth(60)
+    e.player.setHealth(e.player.getMaxHealth())
+    e.player.storeddata.put(\"Character\", \"Zenith\")
+    e.API.executeCommand(e.player.getWorld(), \"/attribute \"+e.player.getDisplayName()+\" minecraft:generic.movement_speed base set 0.15\")
+    for (var i = 0; i < 9; i++) {
+      e.player.giveItem(e.player.world.getBlock(3, 100, 0).getContainer().getSlot(i))
+    }
+    e.player.closeGui()
+  }
+  if (e.buttonId == 41) {
+    e.player.setPosition(0.01, -61, 0.01)
+    e.player.storeddata.put(\"Armor\", 1)
+    e.player.setMaxHealth(400)
+    e.player.setHealth(e.player.getMaxHealth())
+    e.player.storeddata.put(\"Character\", \"Galactic\")
+    e.API.executeCommand(e.player.getWorld(), \"/attribute \"+e.player.getDisplayName()+\" minecraft:generic.movement_speed base set 0.1\")
+    for (var i = 0; i < 9; i++) {
+      e.player.giveItem(e.player.world.getBlock(4, 100, 0).getContainer().getSlot(i))
+    }
+    e.player.world.playSoundAt(e.player.getPos(), \"minecraft:entity.wither.spawn\", 2, 1)
+    e.player.closeGui()
+  }
+}",
+            "Console": [
+            ],
+            "ScriptList": [
+            ]
+        }
+    ],
+    "ScriptLanguage": "ECMAScript"
+}
