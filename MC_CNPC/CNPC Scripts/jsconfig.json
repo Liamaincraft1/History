@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "checkJs": true,
+    "typeRoots": [
+      "@types/customnpcs.d.ts"
+    ]
+  }
+}
